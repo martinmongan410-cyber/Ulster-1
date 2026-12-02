@@ -1,0 +1,8 @@
+{
+  "appId": "com.mybank.ulster",
+  "appName": "Ulster Bank",
+  "webDir": "www",
+  "android": {
+    "allowMixedContent": false
+  }
+}
